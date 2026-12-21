@@ -1,41 +1,16 @@
-<div align="center">
-
-# Hi there 👋 I'm 박지원
-
-AI와 함께라서 더 재밌는 요즘.
-
-[![Email](https://img.shields.io/badge/Email-tmehd9603%40naver.com-03C75A?style=flat-square&logo=naver&logoColor=white)](mailto:tmehd9603@naver.com)
-
-</div>
-
----
-
-### 🙋‍♀️ About Me
-- 🧭 사용자 인터뷰부터 출시·운영까지 서비스 전 과정을 직접 기획하는 PM
-- 💳 PG 플랫폼 기획 · 정부과제 UX/UI 기획 경험
-- 🤖 요즘은 AI 에이전트와 함께 생활 서비스를 직접 개발하는 중
-
-### 🛠 Tools & Skills
-
-**Planning & Design**  
-![Figma](https://img.shields.io/badge/Figma-F24E1E?style=flat-square&logo=figma&logoColor=white)
-![Miricanvas](https://img.shields.io/badge/미리캔버스-00C4CC?style=flat-square&logoColor=white)
-![Notion](https://img.shields.io/badge/Notion-000000?style=flat-square&logo=notion&logoColor=white)
-
-**AI & Dev**  
-![Cursor](https://img.shields.io/badge/Cursor-000000?style=flat-square&logo=cursor&logoColor=white)
-![Claude](https://img.shields.io/badge/Claude-D97757?style=flat-square&logo=claude&logoColor=white)
-![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
-![n8n](https://img.shields.io/badge/n8n-EA4B71?style=flat-square&logo=n8n&logoColor=white)
-![Java](https://img.shields.io/badge/Java-007396?style=flat-square&logo=openjdk&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
-
-### 📊 GitHub Stats
-<p align="left">
-  <img height="165" src="https://github-readme-stats.vercel.app/api?username=Olivia-Park&show_icons=true&count_private=true&rank_icon=github&hide_border=true" />
-</p>
-
 ### 🔥 Commit Streak
 <p align="left">
-  <img src="https://streak-stats.demolab.com?user=Olivia-Park&hide_border=true&locale=ko" />
+<img src="https://streak-stats.demolab.com?user=Olivia-Park&hide_border=true&locale=ko" />
+</p>
+
+### 🟡 Pacman eats my contributions
+<p align="left">
+<img src="https://raw.githubusercontent.com/Olivia-Park/Olivia-Park/output/pacman-contribution-graph-dark.svg" />
+</p>
+
+### 🐾 My Pets
+<p align="left">
+<a href="https://github.com/devxb/gitanimals">
+<img src="https://render.gitanimals.org/farms/Olivia-Park" />
+</a>
 </p>
