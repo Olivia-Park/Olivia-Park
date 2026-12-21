@@ -1,7 +1,4 @@
-### 🔥 Commit Streak
-<p align="left">
-<img src="https://streak-stats.demolab.com?user=Olivia-Park&hide_border=true&locale=ko" />
-</p>
+
 
 ### 🟡 Pacman eats my contributions
 <p align="left">
